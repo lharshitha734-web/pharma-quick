@@ -1,0 +1,16 @@
+{
+  "name": "PharmaQuick - Medicines in 30 Mins",
+  "short_name": "PharmaQuick",
+  "description": "Order medicines in Mysuru - Delivery in 30 mins",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b5ed7",
+  "theme_color": "#0b5ed7",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2966/2966482.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
